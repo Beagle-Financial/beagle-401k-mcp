@@ -1,0 +1,27 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.meetbeagle/401k-plans",
+  "title": "Beagle 401(k) Plans",
+  "description": "Every U.S. employer 401(k) plan: where to log in, employer match, plan status, fees, old 401(k)s.",
+  "version": "1.0.1",
+  "repository": {
+    "url": "https://github.com/Beagle-Financial/beagle-401k-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://mcp.meetbeagle.com",
+  "icons": [
+    {
+      "src": "https://mcp.meetbeagle.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.meetbeagle.com/mcp"
+    }
+  ]
+}
